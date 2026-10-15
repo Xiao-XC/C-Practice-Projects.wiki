@@ -1,57 +1,71 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Python Wiki</h1>
-<p>A personal reference for the Python concepts I've learned while working through freeCodeCamp's Python course and building the projects in this repo. Pages link back to the labs where each concept showed up, so the notes stay tied to real code.</p>
-<h2>Pages</h2>
+<!--StartFragment--><html><head></head><body><h1>C Projects Wiki</h1>
+<p>Documentation for my <a href="https://github.com/Xiao-XC/C-Practice-Projects">C-Practice-Projects</a> repo. I'm a junior-year student learning C to strengthen low-level programming fundamentals, starting with Bro Code's <em>C Programming Full Course for Free</em> and moving into independent projects.</p>
+<h2>Projects</h2>
 
-Page | What's in it | Seen in
+Project | Type | Concepts
 -- | -- | --
-Basics-and-IO | print, input, variables, types, type conversion | Across the repo
-Control-Flow | if/elif/else, for, while, range, break/continue | User-Configuration-Manager, ISBN-Validator
-Strings | f-strings, slicing, common string methods | User-Configuration-Manager, ISBN-Validator
-Functions | Parameters, return values, defaults, scope | User-Configuration-Manager
-Data-Structures | Lists, tuples, sets, dictionaries, CRUD on a dict | User-Configuration-Manager
-Classes-and-OOP | class, __init__, methods, __str__, validation | Planet-Class
-Errors-and-Exceptions | try/except, raise, common error types | ISBN-Validator, Planet-Class
-Modules-and-Libraries | import, standard library, installing packages | Course material
-Debugging | A repeatable process for finding and fixing bugs | ISBN-Validator
-Common-Gotchas | Mistakes worth remembering, with the fix for each | Across the repo
+[[Shopping-Cart-Program]] | Bro Code course project | char[], float, int, fgets, scanf, strlen, formatted output
+[[Mad-Libs-Game]] | Bro Code course project | char[], fgets, strlen, repeated input patterns, multi-line printf
+[[Circle-Calculator-Program]] | Bro Code course project | double, const, math.h, pow(), formatted %.2lf output
+[[Compound-Interest-Calculator]] | Bro Code course project | mixed double/int input, percent-to-decimal conversion, pow(), escaping % in printf
+[[Weight-Converter-Program]] | Bro Code course project | if / else if / else, conditional logic, unit conversion math
+[[Temperature-Converter]] | Bro Code course project | char input, scanf("%c", ...), if / else if / else
+[[Basic-Calculator-Program]] | Bro Code course project | switch / case / default / break, char operators, scanf(" %c", ...)
+[[Number-Guessing-Game]] | Bro Code course project | rand(), srand(time(NULL)), do-while, tracking state across iterations
+[[Rock-Paper-Scissors]] | Bro Code course project | function prototypes, getUserChoice() / getComputerChoice() / checkWinner(), return values, do-while validation, switch, compound logical conditions
+[[Banking-Program]] | Bro Code course project | functions with return values, shared state, input validation, switch in a do-while menu, Sleep() from windows.h
+[[Quiz-Game]] | Bro Code course project | 2D arrays of strings, parallel arrays, for loops, toupper(), sizeof(arr)/sizeof(arr[0])
+[[Digital-Clock]] | Bro Code course project | time_t, struct tm, localtime(), Sleep(), system("cls"), _kbhit() / _getch()
+[[Time-Utility-Program]] | Capstone project | typedef struct, arrays of structs, time_t / struct tm, localtime() vs gmtime(), non-blocking input, 12/24-hour conversion, elapsed-time math
 
 
-<h2>Coming next</h2>
-<p>Comprehensions, file I/O, and the data/AI toolkit (NumPy, pandas, data cleaning, exploratory data analysis). Pages get added as I learn them.</p>
-<h2>Conventions</h2>
+<h2>Guides</h2>
 <ul>
-<li>Code samples are short and self-contained, and meant to run as-is in Python 3.</li>
-<li>Run a file with: <code>python file.py</code></li>
-<li>Notes marked <strong>Gotcha</strong> are mistakes that are easy to make.</li>
+<li>[[Skill-Roadmap]]: what I'm learning, in order</li>
+<li>[[Planned-Projects]]: independent projects coming next</li>
+<li>[[How-I-Learn]]: my workflow for building and documenting each project</li>
+<li>[[Project-Template]]: the page format every project follows</li>
+</ul>
+<h2>Repo layout</h2>
+<ul>
+<li>Each project has its own folder with its own README.</li>
+<li><code>README.md</code>: the root README lists everything.</li>
+<li><code>c-project-tracker.md</code>: progress log for every project.</li>
 </ul></body></html><!--EndFragment-->
 </body>
-</html># Python Wiki
+</html># C Projects Wiki
 
-A personal reference for the Python concepts I've learned while working through freeCodeCamp's Python course and building the projects in this repo. Pages link back to the labs where each concept showed up, so the notes stay tied to real code.
+Documentation for my [[C-Practice-Projects](https://github.com/Xiao-XC/C-Practice-Projects)](https://github.com/Xiao-XC/C-Practice-Projects) repo. I'm a junior-year student learning C to strengthen low-level programming fundamentals, starting with Bro Code's *C Programming Full Course for Free* and moving into independent projects.
 
-## Pages
+## Projects
 
-| Page | What's in it | Seen in |
-|------|--------------|---------|
-| [[Basics-and-IO](https://claude.ai/chat/Basics-and-IO.md)](./Basics-and-IO.md) | `print`, `input`, variables, types, type conversion | Across the repo |
-| [[Control-Flow](https://claude.ai/chat/Control-Flow.md)](./Control-Flow.md) | `if`/`elif`/`else`, `for`, `while`, `range`, `break`/`continue` | User-Configuration-Manager, ISBN-Validator |
-| [[Strings](https://claude.ai/chat/Strings.md)](./Strings.md) | f-strings, slicing, common string methods | User-Configuration-Manager, ISBN-Validator |
-| [[Functions](https://claude.ai/chat/Functions.md)](./Functions.md) | Parameters, return values, defaults, scope | User-Configuration-Manager |
-| [[Data-Structures](https://claude.ai/chat/Data-Structures.md)](./Data-Structures.md) | Lists, tuples, sets, dictionaries, CRUD on a dict | User-Configuration-Manager |
-| [[Classes-and-OOP](https://claude.ai/chat/Classes-and-OOP.md)](./Classes-and-OOP.md) | `class`, `__init__`, methods, `__str__`, validation | Planet-Class |
-| [[Errors-and-Exceptions](https://claude.ai/chat/Errors-and-Exceptions.md)](./Errors-and-Exceptions.md) | `try`/`except`, `raise`, common error types | ISBN-Validator, Planet-Class |
-| [[Modules-and-Libraries](https://claude.ai/chat/Modules-and-Libraries.md)](./Modules-and-Libraries.md) | `import`, standard library, installing packages | Course material |
-| [[Debugging](https://claude.ai/chat/Debugging.md)](./Debugging.md) | A repeatable process for finding and fixing bugs | ISBN-Validator |
-| [[Common-Gotchas](https://claude.ai/chat/Common-Gotchas.md)](./Common-Gotchas.md) | Mistakes worth remembering, with the fix for each | Across the repo |
+| Project | Type | Concepts |
+|---|---|---|
+| [[Shopping-Cart-Program]] | Bro Code course project | `char[]`, `float`, `int`, `fgets`, `scanf`, `strlen`, formatted output |
+| [[Mad-Libs-Game]] | Bro Code course project | `char[]`, `fgets`, `strlen`, repeated input patterns, multi-line `printf` |
+| [[Circle-Calculator-Program]] | Bro Code course project | `double`, `const`, `math.h`, `pow()`, formatted `%.2lf` output |
+| [[Compound-Interest-Calculator]] | Bro Code course project | mixed `double`/`int` input, percent-to-decimal conversion, `pow()`, escaping `%` in `printf` |
+| [[Weight-Converter-Program]] | Bro Code course project | `if` / `else if` / `else`, conditional logic, unit conversion math |
+| [[Temperature-Converter]] | Bro Code course project | `char` input, `scanf("%c", ...)`, `if` / `else if` / `else` |
+| [[Basic-Calculator-Program]] | Bro Code course project | `switch` / `case` / `default` / `break`, `char` operators, `scanf(" %c", ...)` |
+| [[Number-Guessing-Game]] | Bro Code course project | `rand()`, `srand(time(NULL))`, `do-while`, tracking state across iterations |
+| [[Rock-Paper-Scissors]] | Bro Code course project | function prototypes, `getUserChoice()` / `getComputerChoice()` / `checkWinner()`, return values, `do-while` validation, `switch`, compound logical conditions |
+| [[Banking-Program]] | Bro Code course project | functions with return values, shared state, input validation, `switch` in a `do-while` menu, `Sleep()` from `windows.h` |
+| [[Quiz-Game]] | Bro Code course project | 2D arrays of strings, parallel arrays, `for` loops, `toupper()`, `sizeof(arr)/sizeof(arr[0])` |
+| [[Digital-Clock]] | Bro Code course project | `time_t`, `struct tm`, `localtime()`, `Sleep()`, `system("cls")`, `_kbhit()` / `_getch()` |
+| [[Time-Utility-Program]] | Capstone project | `typedef struct`, arrays of structs, `time_t` / `struct tm`, `localtime()` vs `gmtime()`, non-blocking input, 12/24-hour conversion, elapsed-time math |
 
-## Coming next
+## Guides
 
-Comprehensions, file I/O, and the data/AI toolkit (NumPy, pandas, data cleaning, exploratory data analysis). Pages get added as I learn them.
+- [[Skill-Roadmap]]: what I'm learning, in order
+- [[Planned-Projects]]: independent projects coming next
+- [[How-I-Learn]]: my workflow for building and documenting each project
+- [[Project-Template]]: the page format every project follows
 
-## Conventions
+## Repo layout
 
-- Code samples are short and self-contained, and meant to run as-is in Python 3.
-- Run a file with: `python file.py`
-- Notes marked **Gotcha** are mistakes that are easy to make.
+- Each project has its own folder with its own README.
+- `README.md`: the root README lists everything.
+- `c-project-tracker.md`: progress log for every project.
